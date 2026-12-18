@@ -169,7 +169,27 @@ From the `client` directory:
 ```bash
 npm run build
 ```
+## Application Screenshots
 
+### Login
+![Login Page](screenshots/login.png)
+
+### Customer Dashboard
+![Customer Dashboard](screenshots/customer-dashboard1.png)
+![Customer Dashboard - Additional View](screenshots/customer-dashboard2.png)
+
+### Agent Dashboard
+![Agent Dashboard](screenshots/agent-dashboard.png)
+![Agent Dashboard - Additional View](screenshots/agent-dashboard1.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard - Additional View 1](screenshots/admin-dashboard1.png)
+![Admin Dashboard - Additional View 2](screenshots/admin-dashboard2.png)
+![Admin Dashboard - Additional View 3](screenshots/admin-dashboard3.png)
+
+### Ticket Comments
+![Ticket Comments](screenshots/tickets-comments.png)
 ## User Roles
 
 | Feature | Customer | Agent | Admin |
